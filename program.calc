@@ -1,0 +1,12 @@
+func calc(a, b) {
+    let result = a + b
+
+    if result > 10 {
+        return result * 2
+    }
+
+    return result
+}
+
+print calc(3, 4)
+print calc(6, 7)
